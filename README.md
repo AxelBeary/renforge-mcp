@@ -7,6 +7,12 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![CI](https://github.com/alex-jordan547/renforge-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/alex-jordan547/renforge-mcp/actions/workflows/ci.yml)
 
+> **本 fork 维护者声明 / This fork maintainer's statement**
+>
+> 我不欢迎 Anthropic 的模型（包括 Claude），也不欢迎 Anthropic 公司的产品与软件生态使用我的软件和作品。I do not welcome the use of my software or other work by Anthropic's models (including Claude) or by Anthropic's products and software ecosystem.
+>
+> 本声明仅代表本 fork 维护者，不代表上游项目或作者，也不改变上游许可证。This statement represents the fork maintainer only, not the upstream project or its authors, and does not modify the upstream license.
+
 RenForge is an **MCP (Model Context Protocol) server, CLI, and web dashboard**
 for working with [Ren'Py](https://www.renpy.org/) visual-novel projects.
 
